@@ -115,8 +115,41 @@
   footer code { color: var(--purple-light); font-family: ui-monospace, Menlo, Consolas, monospace; }
   @media (max-width: 640px) {
     .compare { grid-template-columns: 1fr; }
-    header { padding: 64px 0 56px; }
+    header { padding: 48px 0 36px; }
     nav .links a:not(.btn) { display: none; }
+    /* compact mobile: cut the vertical length */
+    .wrap { padding: 0 18px; }
+    h1 { font-size: 2.35rem; }
+    .hero-sub { font-size: 1.05rem; margin: 18px 0 24px; }
+    .eyebrow { margin-bottom: 18px; }
+    section { padding: 40px 0; }
+    h2 { font-size: 1.7rem; }
+    .sub { font-size: 1rem; margin-top: 10px; }
+    .trio { padding: 12px 0 40px; gap: 14px; }
+    .trio-item { padding-top: 14px; }
+    .trio-item h3 { font-size: 1.1rem; margin-bottom: 4px; }
+    .trio-item p { font-size: 0.92rem; }
+    .stack { grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 28px; }
+    .stack-card { padding: 16px; border-radius: 16px; }
+    .stack-card h3 { font-size: 1rem; margin: 8px 0 4px; }
+    .stack-card p { font-size: 0.85rem; line-height: 1.45; }
+    .compare { margin-top: 28px; }
+    .compare-box { padding: 20px; }
+    .compare-box h3 { font-size: 1.15rem; margin-bottom: 10px; }
+    .compare-box li { padding: 6px 0; font-size: 0.92rem; }
+    .stats { grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 28px; }
+    .stat { padding-top: 12px; }
+    .stat .num { font-size: 1.9rem; }
+    .stat .label { font-size: 0.88rem; margin-top: 2px; }
+    .chips { margin-top: 24px; gap: 8px; }
+    .chip { font-size: 0.85rem; padding: 8px 13px; }
+    .link-list { grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 28px; }
+    .link-row { padding: 13px 14px; border-radius: 13px; }
+    .link-row .name { font-size: 0.92rem; }
+    .link-row .handle { font-size: 0.8rem; }
+    .link-row .arrow { display: none; }
+    .cta { padding: 56px 0; }
+    footer { padding: 22px 0 32px; }
   }
 </style>
 </head>
